@@ -1,0 +1,16 @@
+{
+  "name": "Cooking Cody",
+  "short_name": "Cooking Cody",
+  "description": "手工港式點心・香港街頭小食",
+  "lang": "zh-Hant",
+  "id": "/cooking-cody-test/",
+  "start_url": "/cooking-cody-test/",
+  "display": "standalone",
+  "background_color": "#fff9ed",
+  "theme_color": "#fff9ed",
+  "icons": [
+    { "src": "/cooking-cody-test/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/cooking-cody-test/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/cooking-cody-test/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
